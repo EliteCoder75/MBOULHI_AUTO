@@ -12,7 +12,7 @@ motor: 1.0 TCe 90Ch
 fuel: Essence
 exterior_color: Gris Nardo
 interior_color: Noir
-price: "15900"
+price: "14900"
 types:
   - neuf
 destination: export
