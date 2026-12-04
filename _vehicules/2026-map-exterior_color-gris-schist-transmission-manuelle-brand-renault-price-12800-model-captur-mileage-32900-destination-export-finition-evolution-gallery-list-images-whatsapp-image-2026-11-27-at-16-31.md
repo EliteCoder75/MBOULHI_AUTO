@@ -16,7 +16,7 @@ price: "12800"
 types:
   - occasion
 destination: export
-image: images/1730991135-0.webp
+image: images/renault_22capturiconicsu2bfr_griscassiopée_angular-front.jpg
 gallery:
   - images/whatsapp-image-2026-11-27-at-16.31.13.webp
   - images/whatsapp-image-2026-11-27-at-16.31.13-1-.webp
